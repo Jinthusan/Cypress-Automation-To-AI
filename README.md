@@ -1,4 +1,4 @@
-# CPRESS AUTOMATION TO AI
+# CYPRESS AUTOMATION TO AI
 
 Senior-style QA Automation Portfolio covering:
 
